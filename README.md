@@ -1,5 +1,9 @@
 # Retail Sales Performance & Customer Analytics Dashboard
 
+🔗 **Live Dashboard:** https://kayalvizhi-thiyagarajan2006.github.io/retail-sales-dashboard/
+
+💻 **GitHub Repository:** https://github.com/kayalvizhi-thiyagarajan2006/retail-sales-dashboard
+
 **Author:** Kayalvizhi Thiyagarajan
 **Course:** BCA Artificial Intelligence and Data Science
 **Institution:** Dr. M.G.R. Educational and Research Institute
@@ -25,7 +29,7 @@ An interactive, 6-page business intelligence dashboard built from a retail star-
 HTML, CSS, JavaScript and Chart.js. Data was prepared from 8 CSV files with Python (pandas).
 
 ## How to open
-Open `index.html` in any browser (internet needed for the Chart.js library), or use the GitHub Pages link.
+Open `index.html` in any browser (internet needed for the Chart.js library), or use the live dashboard link above.
 
 ## Key findings
 - Sales are flat at about 9.4–9.6 billion per year, with a steady 36% profit margin.
