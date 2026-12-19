@@ -1,8 +1,7 @@
 # Retail Sales Performance & Customer Analytics Dashboard
 
-🔗 **Live Dashboard:** https://kayalvizhi-thiyagarajan2006.github.io/retail-sales-dashboard/
+🔗 **Live Dashboard:**https://link-request-f8ce98.netlify.app/#p1
 
-💻 **GitHub Repository:** https://github.com/kayalvizhi-thiyagarajan2006/retail-sales-dashboard
 
 **Author:** Kayalvizhi Thiyagarajan
 **Course:** BCA Artificial Intelligence and Data Science
